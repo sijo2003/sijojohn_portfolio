@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" fill="none">
+  <defs>
+    <linearGradient id="hospBg" x1="0" y1="0" x2="480" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="200" fill="url(#hospBg)"/>
+  <circle cx="70" cy="160" r="54" fill="#bae6fd" fill-opacity="0.5"/>
+
+  <!-- Calendar & Booking UI -->
+  <rect x="44" y="28" width="236" height="144" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M44 42C44 34.268 50.268 28 58 28H266C273.732 28 280 34.268 280 42V58H44V42Z" fill="#0ea5e9"/>
+  <rect x="64" y="39" width="96" height="8" rx="4" fill="#ffffff"/>
+
+  <!-- Calendar Slots -->
+  <rect x="62" y="74" width="40" height="32" rx="6" fill="#f1f5f9"/>
+  <rect x="114" y="74" width="40" height="32" rx="6" fill="#e0f2fe" stroke="#38bdf8"/>
+  <rect x="166" y="74" width="40" height="32" rx="6" fill="#f1f5f9"/>
+  <rect x="218" y="74" width="40" height="32" rx="6" fill="#f1f5f9"/>
+
+  <rect x="62" y="118" width="40" height="32" rx="6" fill="#f1f5f9"/>
+  <rect x="114" y="118" width="40" height="32" rx="6" fill="#f1f5f9"/>
+  <rect x="166" y="118" width="40" height="32" rx="6" fill="#0f172a"/>
+  <path d="M180 134L185 139L194 129" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="218" y="118" width="40" height="32" rx="6" fill="#e0f2fe"/>
+
+  <!-- Doctor Listing Card -->
+  <rect x="300" y="38" width="136" height="124" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="368" cy="72" r="18" fill="#e0f2fe"/>
+  <circle cx="368" cy="68" r="6" fill="#0ea5e9"/>
+  <path d="M356 82C358 77 362 75 368 75C374 75 378 77 380 82" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round"/>
+  <rect x="326" y="102" width="84" height="8" rx="4" fill="#334155"/>
+  <rect x="336" y="116" width="64" height="6" rx="3" fill="#94a3b8"/>
+  <rect x="324" y="132" width="88" height="16" rx="8" fill="#0ea5e9"/>
+</svg>

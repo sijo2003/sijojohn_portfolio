@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of Sijo John — MCA Graduate & Aspiring Software Developer skilled in Python, Django, Web Development, and Databases." />
+  <title>Sijo John | MCA Graduate &amp; Aspiring Software Developer</title>
+  <link rel="icon" type="image/svg+xml" href="style/images/favicon.svg" />
+  <link rel="stylesheet" href="style/css/style.css" />
+</head>
+
+<body>
+  <!-- Subtle Background Ambient Glows & Portfolio Backdrop -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-artwork"></div>
+    <span class="bg-orb bg-orb-1"></span>
+    <span class="bg-orb bg-orb-2"></span>
+    <span class="bg-orb bg-orb-3"></span>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar-wrapper" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="nav-logo" aria-label="Sijo John Home">
+        <span class="logo-mark" aria-hidden="true">SJ</span>
+        <span class="logo-text">Sijo John</span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#internship" class="nav-link">Internship</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"
+          title="Switch Light / Dark theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="hamburger" id="hamburger-btn" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 3. Home / Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Software Developer Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&apos;m <span class="gradient-text">Sijo John</span>
+          </h1>
+
+          <p class="hero-subtitle" aria-live="polite">
+            <span class="subtitle-static">MCA Graduate | Aspiring Software Developer</span>
+            <span class="subtitle-dynamic-row">
+              <span class="prompt-arrow" aria-hidden="true">&gt;_</span>
+              <span id="typing-text" class="typing-text">MCA Graduate | Aspiring Software Developer</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero-description">
+            Enthusiastic MCA graduate with a background in Computer Science and practical experience in Python Django
+            web development. Interested in software development, web technologies, and building practical solutions
+            through technology.
+          </p>
+
+          <div class="hero-cta">
+            <a href="SijoJohn_resume.pdf" download="Sijo_John_Resume.pdf" class="btn btn-primary"
+              id="download-resume-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="socials-label">Connect:</span>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-pill"
+              aria-label="GitHub Profile (Placeholder link)"
+              title="GitHub (Placeholder link — replace with profile URL)" data-placeholder-link="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                </path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-pill"
+              aria-label="LinkedIn Profile (Placeholder link)"
+              title="LinkedIn (Placeholder link — replace with profile URL)" data-placeholder-link="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right: Profile Photo + Snapshot Showcase -->
+        <div class="hero-visual reveal">
+          <div class="dev-showcase glass-card">
+            <div class="hero-profile-banner">
+              <div class="hero-photo-ring">
+                <div class="hero-photo-frame">
+                  <img src="style/images/sijo-john.jpg" alt="Portrait of Sijo John" class="hero-photo" />
+                </div>
+              </div>
+              <div class="hero-profile-meta">
+                <span class="profile-name">Sijo John</span>
+                <span class="profile-role">MCA Graduate &bull; Python / Django</span>
+                <span class="profile-loc">Kollam, Kerala, India</span>
+              </div>
+            </div>
+
+            <div class="hero-snapshot-grid">
+              <div class="snapshot-tile">
+                <span class="snapshot-label">Education</span>
+                <strong class="snapshot-value">MCA (2024–2026)</strong>
+                <span class="snapshot-sub">Kerala University</span>
+              </div>
+
+              <div class="snapshot-tile">
+                <span class="snapshot-label">Internship</span>
+                <strong class="snapshot-value">Python Django</strong>
+                <span class="snapshot-sub">SoftZane Solutions</span>
+              </div>
+
+              <div class="snapshot-tile">
+                <span class="snapshot-label">Focus Area</span>
+                <strong class="snapshot-value">Full-Stack &amp; APIs</strong>
+                <span class="snapshot-sub">Web &amp; Databases</span>
+              </div>
+
+              <div class="snapshot-tile">
+                <span class="snapshot-label">Portfolio</span>
+                <strong class="snapshot-value">4 Core Projects</strong>
+                <span class="snapshot-sub">Django, PHP &amp; ML</span>
+              </div>
+            </div>
+
+            <div class="hero-stack-ribbon">
+              <span class="stack-ribbon-label">Core Stack</span>
+              <div class="stack-ribbon-tags">
+                <span class="stack-pill">Python</span>
+                <span class="stack-pill">Django</span>
+                <span class="stack-pill">REST APIs</span>
+                <span class="stack-pill">MySQL</span>
+                <span class="stack-pill">JavaScript</span>
+                <span class="stack-pill">HTML / CSS</span>
+              </div>
+            </div>
+
+            <div class="floating-chip chip-top" aria-hidden="true">
+              <span class="chip-dot"></span>
+              <span>Python &amp; Django</span>
+            </div>
+            <div class="floating-chip chip-bottom" aria-hidden="true">
+              <span class="chip-dot cyan"></span>
+              <span>REST APIs &amp; MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Introduction</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Academic foundation in Computer Science paired with hands-on Django web
+            development experience.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass-card reveal">
+            <h3 class="about-heading">Building Practical, Database-Driven Applications</h3>
+            <p class="about-text">
+              I am a <strong>Master of Computer Applications (MCA)</strong> graduate with a strong foundation from my
+              <strong>B.Sc. in Computer Science</strong>. During my internship in <strong>Python Django</strong> at
+              SoftZane Solutions, I worked on developing web applications, building REST APIs, managing MySQL databases,
+              and integrating frontend components.
+            </p>
+            <p class="about-text">
+              With solid knowledge of web development, relational databases, and core programming languages, I am eager
+              to learn new technologies and contribute to building reliable, real-world software applications.
+            </p>
+
+            <div class="about-visual">
+              <img src="style/images/developer-illustration.svg"
+                alt="Developer workspace and backend architecture illustration" loading="lazy" />
+            </div>
+
+            <div class="about-interests">
+              <span class="interests-label">Personal Interests:</span>
+              <div class="interest-tags">
+                <span class="tag">Coding</span>
+                <span class="tag">Web Development</span>
+                <span class="tag">Editing (Photo/Video)</span>
+                <span class="tag">Drawing &amp; Sketching</span>
+                <span class="tag">Learning New Technologies</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>MCA &amp; B.Sc. CS</h4>
+                <p>Postgraduate and undergraduate degrees in Computer Applications &amp; Computer Science from Kerala
+                  University.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Python Django Internship</h4>
+                <p>Hands-on industry internship building Django web apps, REST APIs, backend logic, and MySQL
+                  integrations.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Web, Databases &amp; Code</h4>
+                <p>Practical experience across Python, Java, C, JavaScript, PHP, HTML/CSS, MySQL, and SQLite.</p>
+              </div>
+            </div>
+
+            <div class="highlight-item glass-card">
+              <div class="highlight-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 2v4"></path>
+                  <path d="m16.2 7.8 2.9-2.9"></path>
+                  <path d="M18 12h4"></path>
+                  <path d="m16.2 16.2 2.9 2.9"></path>
+                  <path d="M12 18v4"></path>
+                  <path d="m4.9 19.1 2.9-2.9"></path>
+                  <path d="M2 12h4"></path>
+                  <path d="m4.9 4.9 2.9 2.9"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Continuous Learner</h4>
+                <p>Motivated to adopt modern tools and develop practical, user-focused real-world applications.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Consistent academic progression in Computer Science and Applications.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2024 – 2026</span>
+                <span class="timeline-badge">Postgraduate</span>
+              </div>
+              <h3 class="timeline-title">MCA (Master of Computer Applications)</h3>
+              <p class="timeline-institution">Mar Thoma Institute of Information Technology</p>
+              <p class="timeline-board">Kerala University &bull; Kerala, India</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2021 – 2024</span>
+                <span class="timeline-score">Score: 68%</span>
+              </div>
+              <h3 class="timeline-title">B.Sc. Computer Science</h3>
+              <p class="timeline-institution">University Institute of Technology, Yeroor</p>
+              <p class="timeline-board">Kerala University &bull; Kerala, India</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2019 – 2021</span>
+                <span class="timeline-score">Score: 77%</span>
+              </div>
+              <h3 class="timeline-title">Higher Secondary Education</h3>
+              <p class="timeline-institution">Jawahar Higher Secondary School</p>
+              <p class="timeline-board">DHSE &bull; Kerala, India</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Core languages, web frameworks, databases, and tools organized by domain.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming</h3>
+                <span class="skill-category-label">5 Languages</span>
+              </div>
+            </div>
+            <div class="skill-progress-track" aria-hidden="true">
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Python</li>
+              <li class="skill-chip">Java</li>
+              <li class="skill-chip">C</li>
+              <li class="skill-chip">JavaScript</li>
+              <li class="skill-chip">PHP</li>
+            </ul>
+          </article>
+
+          <!-- Web Development -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                  <path d="M2 12h20"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Web Development</h3>
+                <span class="skill-category-label">Frontend, Backend &amp; APIs</span>
+              </div>
+            </div>
+            <div class="skill-progress-track" aria-hidden="true">
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">HTML</li>
+              <li class="skill-chip">CSS</li>
+              <li class="skill-chip">Bootstrap</li>
+              <li class="skill-chip">Django</li>
+              <li class="skill-chip">REST APIs</li>
+            </ul>
+          </article>
+
+          <!-- Databases -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Databases</h3>
+                <span class="skill-category-label">Relational Data Systems</span>
+              </div>
+            </div>
+            <div class="skill-progress-track" aria-hidden="true">
+              <span class="skill-segment filled purple"></span>
+              <span class="skill-segment filled purple"></span>
+              <span class="skill-segment filled purple"></span>
+              <span class="skill-segment"></span>
+              <span class="skill-segment"></span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">MySQL</li>
+              <li class="skill-chip">SQL</li>
+              <li class="skill-chip">SQLite</li>
+            </ul>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <span class="skill-category-label">Development &amp; Analytics</span>
+              </div>
+            </div>
+            <div class="skill-progress-track" aria-hidden="true">
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+              <span class="skill-segment filled"></span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Git</li>
+              <li class="skill-chip">GitHub</li>
+              <li class="skill-chip">Visual Studio Code</li>
+              <li class="skill-chip">Microsoft Excel</li>
+              <li class="skill-chip">Power BI</li>
+            </ul>
+          </article>
+
+          <!-- Other -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card-header">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Other</h3>
+                <span class="skill-category-label">Operating Systems &amp; Office</span>
+              </div>
+            </div>
+            <div class="skill-progress-track" aria-hidden="true">
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment filled cyan"></span>
+              <span class="skill-segment"></span>
+              <span class="skill-segment"></span>
+            </div>
+            <ul class="skill-chips">
+              <li class="skill-chip">Linux Fundamentals</li>
+              <li class="skill-chip">Windows</li>
+              <li class="skill-chip">Microsoft Office</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Internship Experience Section -->
+    <section id="internship" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Work Experience</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <p class="section-subtitle">Practical industry training in backend and full-stack web application development.
+          </p>
+        </div>
+
+        <article class="internship-card glass-card reveal">
+          <div class="internship-header">
+            <div class="internship-title-group">
+              <div class="company-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="internship-role">Python Django Intern</h3>
+                <p class="internship-company">SoftZane Solutions</p>
+              </div>
+            </div>
+            <span class="internship-tag">Python &bull; Django &bull; MySQL &bull; REST APIs</span>
+          </div>
+
+          <div class="internship-body">
+            <ul class="internship-list">
+              <li>Developed and maintained web applications using Python and Django.</li>
+              <li>Assisted in building REST APIs.</li>
+              <li>Implemented backend logic.</li>
+              <li>Managed MySQL databases.</li>
+              <li>Integrated frontend components.</li>
+              <li>Participated in debugging, code optimization, and project deployment.</li>
+            </ul>
+
+            <div class="internship-visual">
+              <img src="style/images/internship-django.svg" alt="Python Django REST API and MySQL workflow illustration"
+                loading="lazy" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Full-stack web applications and machine learning solutions built across academic
+            and practical domains.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-1">
+              <img src="style/images/project-medical.svg" alt="Medical Crisis Management System interface illustration"
+                class="project-banner-img" loading="lazy" />
+              <span class="project-index" aria-hidden="true">01</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Medical Crisis Management System</h3>
+              <p class="project-desc">
+                Developed a full-stack emergency response web application with emergency reporting, hospital and
+                ambulance management, GPS tracking, a hybrid AI chatbot using RAG and rule-based responses, and REST
+                APIs.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">Bootstrap</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-2">
+              <img src="style/images/project-relokart.svg" alt="Relokart relocation management platform illustration"
+                class="project-banner-img" loading="lazy" />
+              <span class="project-index" aria-hidden="true">02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Relokart</h3>
+              <p class="project-desc">
+                Developed a full-stack relocation management application with database-driven modules, role-based
+                authentication, data handling, APIs, and application testing.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Django</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">SQLite</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-3">
+              <img src="style/images/project-electricity.svg"
+                alt="Electricity Theft Detection smart-meter analytics illustration" class="project-banner-img"
+                loading="lazy" />
+              <span class="project-index" aria-hidden="true">03</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Electricity Theft Detection</h3>
+              <p class="project-desc">
+                Developed a machine learning solution to identify abnormal electricity consumption patterns using
+                smart-meter data. Performed preprocessing, feature engineering, classification, and consumption pattern
+                analysis.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Machine Learning</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card reveal">
+            <div class="project-visual project-visual-4">
+              <img src="style/images/project-hospital.svg"
+                alt="Hospital Appointment Booking System scheduling illustration" class="project-banner-img"
+                loading="lazy" />
+              <span class="project-index" aria-hidden="true">04</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Hospital Appointment Booking System</h3>
+              <p class="project-desc">
+                Developed a web-based hospital appointment booking system with doctor listings, appointment scheduling,
+                and admin management features.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">PHP</span>
+                <span class="tech-tag">MySQL</span>
+                <span class="tech-tag">HTML</span>
+                <span class="tech-tag">CSS</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Certifications Section -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Verified courses and training completed across software engineering, cloud, and
+            analytics.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>Software Testing</h3>
+              <p>AY Tech</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>Python Django</h3>
+              <p>SoftZane Solutions</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>Full Stack Web Development Bootcamp</h3>
+              <p>Udemy</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>Introduction to Cybersecurity</h3>
+              <p>Cisco Networking Academy</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>Data Analytics</h3>
+              <p>AY Tech</p>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card reveal">
+            <div class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="cert-info">
+              <h3>AWS Fundamentals</h3>
+              <p>Coursera</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Soft Skills Section -->
+    <section id="soft-skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interpersonal Strengths</span>
+          <h2 class="section-title">Soft Skills</h2>
+          <p class="section-subtitle">Professional habits that support team collaboration and dependable delivery.</p>
+        </div>
+
+        <div class="soft-skills-grid reveal">
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Communication</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Analytical Thinking</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Problem Solving</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Teamwork</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Adaptability</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Quick Learning</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Active Listening</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Time Management</span>
+          </div>
+          <div class="soft-skill-pill glass-card">
+            <span class="soft-dot" aria-hidden="true"></span>
+            <span>Attention to Detail</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">Available for software development roles, internships, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-showcase glass-card reveal">
+          <div class="contact-header">
+            <div class="contact-identity">
+              <div class="contact-avatar" aria-hidden="true">
+                <img src="style/images/sijo-john.jpg" alt="" />
+              </div>
+              <div>
+                <span class="contact-availability">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  Available for Opportunities
+                </span>
+                <h3 class="contact-name">Sijo John</h3>
+                <p class="contact-role">MCA Graduate | Aspiring Software Developer</p>
+              </div>
+            </div>
+
+            <div class="contact-action-buttons">
+              <a href="mailto:sijojohnanchal2003@gmail.com" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>Send Email</span>
+              </a>
+
+              <a href="tel:+918547711301" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                <span>Call Now</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-details-grid">
+            <a href="mailto:sijojohnanchal2003@gmail.com" class="contact-tile">
+              <div class="contact-item-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">sijojohnanchal2003@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="tel:+918547711301" class="contact-tile">
+              <div class="contact-item-icon secondary" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+91-8547711301</span>
+              </div>
+            </a>
+
+            <div class="contact-tile">
+              <div class="contact-item-icon tertiary" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-tile-body">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Kollam, Kerala, India</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-compose" id="contact-form" novalidate>
+            <div class="contact-compose-header">
+              <div>
+                <h4 class="contact-compose-title">Send an Email Directly</h4>
+                <p class="contact-compose-note">Messages are delivered to <strong>sijojohnanchal2003@gmail.com</strong>.</p>
+              </div>
+            </div>
+
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="contact-form-row">
+              <div class="form-group">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Your Email</label>
+                <input type="email" id="sender-email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Job Opportunity / Project Inquiry"
+                required />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..."
+                required></textarea>
+            </div>
+
+            <div class="contact-compose-footer">
+              <button type="submit" class="btn btn-primary" id="contact-submit-btn">
+                <span id="contact-submit-label">Send Email</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+
+          <div class="contact-profiles">
+            <span class="profiles-label">Connect &amp; Profiles:</span>
+            <div class="profiles-links-group">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="profile-link"
+                title="LinkedIn Profile (Placeholder link — replace with actual URL)" data-placeholder-link="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect width="4" height="12" x="2" y="9"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span>LinkedIn Profile</span>
+              </a>
+
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="profile-link"
+                title="GitHub Profile (Placeholder link — replace with actual URL)" data-placeholder-link="GitHub">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                  </path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span>GitHub Profile</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <p class="footer-credit">Designed &amp; Developed by <strong>Sijo John</strong></p>
+        <p class="footer-copy">&copy; <span id="current-year">2026</span> Sijo John. All rights reserved.</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub (Placeholder link)"
+          title="GitHub (Placeholder link)" data-placeholder-link="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+            </path>
+            <path d="M9 18c-4.51 2-5-2-7-2"></path>
+          </svg>
+        </a>
+
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn (Placeholder link)" title="LinkedIn (Placeholder link)" data-placeholder-link="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+
+        <a href="mailto:sijojohnanchal2003@gmail.com" aria-label="Email Sijo John" title="Email Sijo John">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+      stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="style/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" fill="none">
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f7ff"/>
+      <stop offset="100%" stop-color="#e2eef9"/>
+    </linearGradient>
+    <linearGradient id="skyAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="560" height="320" rx="18" fill="url(#skyBg)"/>
+  <circle cx="95" cy="70" r="65" fill="#bae6fd" fill-opacity="0.5"/>
+  <circle cx="465" cy="245" r="78" fill="#cbd5e1" fill-opacity="0.45"/>
+
+  <!-- Monitor / Workspace Frame -->
+  <rect x="65" y="34" width="430" height="236" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M65 50C65 41.1634 72.1634 34 81 34H479C487.837 34 495 41.1634 495 50V68H65V50Z" fill="#f1f5f9"/>
+  <circle cx="88" cy="51" r="5" fill="#94a3b8"/>
+  <circle cx="105" cy="51" r="5" fill="#cbd5e1"/>
+  <circle cx="122" cy="51" r="5" fill="#38bdf8"/>
+  <rect x="210" y="45" width="140" height="12" rx="6" fill="#e2e8f0"/>
+
+  <!-- Left Sidebar Panel -->
+  <rect x="82" y="84" width="96" height="168" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="96" y="102" width="68" height="9" rx="4.5" fill="url(#skyAccent)"/>
+  <rect x="96" y="124" width="54" height="7" rx="3.5" fill="#94a3b8"/>
+  <rect x="96" y="142" width="62" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="96" y="160" width="48" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.7"/>
+  <rect x="96" y="178" width="58" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="96" y="212" width="68" height="24" rx="6" fill="#e0f2fe"/>
+  <rect x="108" y="221" width="44" height="6" rx="3" fill="#0ea5e9"/>
+
+  <!-- Main Code & Architecture Cards -->
+  <rect x="194" y="84" width="284" height="86" rx="10" fill="#0f172a"/>
+  <rect x="212" y="102" width="84" height="8" rx="4" fill="#38bdf8"/>
+  <rect x="306" y="102" width="66" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="228" y="122" width="136" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="228" y="140" width="102" height="7" rx="3.5" fill="#7dd3fc"/>
+  <rect x="338" y="140" width="82" height="7" rx="3.5" fill="#64748b"/>
+
+  <!-- Bottom Two Mini Cards -->
+  <rect x="194" y="182" width="136" height="70" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <circle cx="218" cy="206" r="10" fill="#e0f2fe"/>
+  <path d="M214 206L217 209L223 203" stroke="#0ea5e9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="236" y="201" width="76" height="7" rx="3.5" fill="#334155"/>
+  <rect x="210" y="226" width="102" height="8" rx="4" fill="url(#skyAccent)"/>
+
+  <rect x="342" y="182" width="136" height="70" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <ellipse cx="368" cy="204" rx="12" ry="4.5" stroke="#0ea5e9" stroke-width="1.8"/>
+  <path d="M356 204V218C356 220.485 361.373 222.5 368 222.5C374.627 222.5 380 220.485 380 218V204" stroke="#0ea5e9" stroke-width="1.8"/>
+  <rect x="390" y="201" width="68" height="7" rx="3.5" fill="#334155"/>
+  <rect x="390" y="214" width="50" height="5" rx="2.5" fill="#94a3b8"/>
+
+  <!-- Floating Status Pill -->
+  <rect x="378" y="18" width="142" height="32" rx="16" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="396" cy="34" r="5" fill="#0ea5e9"/>
+  <rect x="408" y="30" width="94" height="8" rx="4" fill="#334155"/>
+</svg>

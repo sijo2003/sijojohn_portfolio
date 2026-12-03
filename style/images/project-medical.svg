@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" fill="none">
+  <defs>
+    <linearGradient id="medBg" x1="0" y1="0" x2="480" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="200" fill="url(#medBg)"/>
+  <circle cx="410" cy="44" r="58" fill="#bae6fd" fill-opacity="0.55"/>
+  <circle cx="72" cy="168" r="46" fill="#cbd5e1" fill-opacity="0.45"/>
+
+  <!-- Dashboard Card -->
+  <rect x="36" y="26" width="265" height="148" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="54" y="44" width="44" height="44" rx="12" fill="#e0f2fe"/>
+  <path d="M76 55V77M65 66H87" stroke="#0ea5e9" stroke-width="4" stroke-linecap="round"/>
+  <rect x="110" y="48" width="120" height="10" rx="5" fill="#334155"/>
+  <rect x="110" y="66" width="84" height="7" rx="3.5" fill="#94a3b8"/>
+
+  <!-- ECG Pulse Line -->
+  <rect x="54" y="102" width="228" height="54" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <path d="M68 130H108L120 112L134 146L148 118L160 130H268" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- GPS + AI RAG Chatbot Floating Card -->
+  <rect x="320" y="38" width="126" height="62" rx="12" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <path d="M342 56C342 51.5817 345.582 48 350 48C354.418 48 358 51.5817 358 56C358 62 350 70 350 70C350 70 342 62 342 56Z" fill="#38bdf8"/>
+  <circle cx="350" cy="56" r="2.5" fill="#ffffff"/>
+  <rect x="368" y="52" width="60" height="7" rx="3.5" fill="#334155"/>
+  <rect x="368" y="66" width="44" height="6" rx="3" fill="#94a3b8"/>
+
+  <rect x="320" y="112" width="126" height="54" rx="12" fill="#0f172a"/>
+  <circle cx="342" cy="139" r="9" fill="#38bdf8" fill-opacity="0.25"/>
+  <circle cx="342" cy="139" r="4" fill="#38bdf8"/>
+  <rect x="360" y="131" width="68" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="360" y="143" width="48" height="5" rx="2.5" fill="#7dd3fc"/>
+</svg>
